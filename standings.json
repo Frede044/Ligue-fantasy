@@ -1,5 +1,5 @@
 {
-  "majLe": "2026-11-29T18:25:00Z",
+  "majLe": "2026-11-30T23:01:18Z",
   "equipes": [
     {
       "abrev": "CAR",
@@ -15,7 +15,7 @@
       "nomFr": "Wild du Minnesota",
       "ville": "Minnesota",
       "pts": 42,
-      "pj": 28
+      "pj": 29
     },
     {
       "abrev": "EDM",
@@ -26,20 +26,20 @@
       "pj": 29
     },
     {
+      "abrev": "OTT",
+      "nom": "Ottawa Senators",
+      "nomFr": "Sénateurs d'Ottawa",
+      "ville": "Ottawa",
+      "pts": 39,
+      "pj": 29
+    },
+    {
       "abrev": "NJD",
       "nom": "New Jersey Devils",
       "nomFr": "Devils du New Jersey",
       "ville": "New Jersey",
       "pts": 38,
       "pj": 27
-    },
-    {
-      "abrev": "OTT",
-      "nom": "Ottawa Senators",
-      "nomFr": "Sénateurs d'Ottawa",
-      "ville": "Ottawa",
-      "pts": 37,
-      "pj": 28
     },
     {
       "abrev": "VGK",
@@ -66,19 +66,27 @@
       "pj": 26
     },
     {
-      "abrev": "NSH",
-      "nom": "Nashville Predators",
-      "nomFr": "Predators de Nashville",
-      "ville": "Nashville",
-      "pts": 34,
-      "pj": 26
-    },
-    {
       "abrev": "DAL",
       "nom": "Dallas Stars",
       "nomFr": "Stars de Dallas",
       "ville": "Dallas",
       "pts": 34,
+      "pj": 26
+    },
+    {
+      "abrev": "NSH",
+      "nom": "Nashville Predators",
+      "nomFr": "Predators de Nashville",
+      "ville": "Nashville",
+      "pts": 34,
+      "pj": 27
+    },
+    {
+      "abrev": "BOS",
+      "nom": "Boston Bruins",
+      "nomFr": "Bruins de Boston",
+      "ville": "Boston",
+      "pts": 33,
       "pj": 26
     },
     {
@@ -104,14 +112,6 @@
       "ville": "Winnipeg",
       "pts": 32,
       "pj": 28
-    },
-    {
-      "abrev": "BOS",
-      "nom": "Boston Bruins",
-      "nomFr": "Bruins de Boston",
-      "ville": "Boston",
-      "pts": 31,
-      "pj": 25
     },
     {
       "abrev": "NYI",
@@ -194,6 +194,14 @@
       "pj": 24
     },
     {
+      "abrev": "CHI",
+      "nom": "Chicago Blackhawks",
+      "nomFr": "Blackhawks de Chicago",
+      "ville": "Chicago",
+      "pts": 24,
+      "pj": 27
+    },
+    {
       "abrev": "CGY",
       "nom": "Calgary Flames",
       "nomFr": "Flames de Calgary",
@@ -226,14 +234,6 @@
       "pj": 24
     },
     {
-      "abrev": "CHI",
-      "nom": "Chicago Blackhawks",
-      "nomFr": "Blackhawks de Chicago",
-      "ville": "Chicago",
-      "pts": 22,
-      "pj": 26
-    },
-    {
       "abrev": "PIT",
       "nom": "Pittsburgh Penguins",
       "nomFr": "Penguins de Pittsburgh",
@@ -254,8 +254,8 @@
       "nom": "Vancouver Canucks",
       "nomFr": "Canucks de Vancouver",
       "ville": "Vancouver",
-      "pts": 13,
-      "pj": 28
+      "pts": 14,
+      "pj": 29
     }
   ]
 }
