@@ -1,5 +1,5 @@
 {
-  "majLe": "2026-12-02T07:25:58Z",
+  "majLe": "2026-12-03T12:11:07Z",
   "equipes": [
     {
       "abrev": "CAR",
@@ -58,6 +58,14 @@
       "pj": 27
     },
     {
+      "abrev": "TBL",
+      "nom": "Tampa Bay Lightning",
+      "nomFr": "Lightning de Tampa Bay",
+      "ville": "Tampa Bay",
+      "pts": 36,
+      "pj": 27
+    },
+    {
       "abrev": "DAL",
       "nom": "Dallas Stars",
       "nomFr": "Stars de Dallas",
@@ -74,12 +82,12 @@
       "pj": 28
     },
     {
-      "abrev": "TBL",
-      "nom": "Tampa Bay Lightning",
-      "nomFr": "Lightning de Tampa Bay",
-      "ville": "Tampa Bay",
-      "pts": 34,
-      "pj": 26
+      "abrev": "UTA",
+      "nom": "Utah Mammoth",
+      "nomFr": "Mammoth de l'Utah",
+      "ville": "Utah",
+      "pts": 35,
+      "pj": 30
     },
     {
       "abrev": "NSH",
@@ -103,14 +111,6 @@
       "nomFr": "Canadiens de Montréal",
       "ville": "Montréal",
       "pts": 33,
-      "pj": 28
-    },
-    {
-      "abrev": "UTA",
-      "nom": "Utah Mammoth",
-      "nomFr": "Mammoth de l'Utah",
-      "ville": "Utah",
-      "pts": 33,
       "pj": 29
     },
     {
@@ -118,16 +118,8 @@
       "nom": "Winnipeg Jets",
       "nomFr": "Jets de Winnipeg",
       "ville": "Winnipeg",
-      "pts": 32,
-      "pj": 29
-    },
-    {
-      "abrev": "STL",
-      "nom": "St. Louis Blues",
-      "nomFr": "Blues de St. Louis",
-      "ville": "St. Louis",
-      "pts": 31,
-      "pj": 27
+      "pts": 33,
+      "pj": 30
     },
     {
       "abrev": "NYI",
@@ -136,6 +128,14 @@
       "ville": "NY Islanders",
       "pts": 31,
       "pj": 27
+    },
+    {
+      "abrev": "STL",
+      "nom": "St. Louis Blues",
+      "nomFr": "Blues de St. Louis",
+      "ville": "St. Louis",
+      "pts": 31,
+      "pj": 28
     },
     {
       "abrev": "NYR",
@@ -234,20 +234,20 @@
       "pj": 27
     },
     {
+      "abrev": "PIT",
+      "nom": "Pittsburgh Penguins",
+      "nomFr": "Penguins de Pittsburgh",
+      "ville": "Pittsburgh",
+      "pts": 22,
+      "pj": 28
+    },
+    {
       "abrev": "CBJ",
       "nom": "Columbus Blue Jackets",
       "nomFr": "Blue Jackets de Columbus",
       "ville": "Columbus",
       "pts": 21,
       "pj": 25
-    },
-    {
-      "abrev": "PIT",
-      "nom": "Pittsburgh Penguins",
-      "nomFr": "Penguins de Pittsburgh",
-      "ville": "Pittsburgh",
-      "pts": 20,
-      "pj": 27
     },
     {
       "abrev": "VAN",
