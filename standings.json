@@ -1,21 +1,29 @@
 {
-  "majLe": "2026-12-05T18:32:21Z",
+  "majLe": "2026-12-06T18:25:22Z",
   "equipes": [
     {
       "abrev": "MIN",
       "nom": "Minnesota Wild",
       "nomFr": "Wild du Minnesota",
       "ville": "Minnesota",
-      "pts": 46,
-      "pj": 31
+      "pts": 48,
+      "pj": 32
     },
     {
       "abrev": "CAR",
       "nom": "Carolina Hurricanes",
       "nomFr": "Hurricanes de la Caroline",
       "ville": "Carolina",
-      "pts": 45,
-      "pj": 28
+      "pts": 47,
+      "pj": 29
+    },
+    {
+      "abrev": "NJD",
+      "nom": "New Jersey Devils",
+      "nomFr": "Devils du New Jersey",
+      "ville": "New Jersey",
+      "pts": 44,
+      "pj": 30
     },
     {
       "abrev": "EDM",
@@ -26,36 +34,36 @@
       "pj": 31
     },
     {
-      "abrev": "NJD",
-      "nom": "New Jersey Devils",
-      "nomFr": "Devils du New Jersey",
-      "ville": "New Jersey",
-      "pts": 42,
-      "pj": 29
-    },
-    {
       "abrev": "VGK",
       "nom": "Vegas Golden Knights",
       "nomFr": "Golden Knights de Vegas",
       "ville": "Vegas",
-      "pts": 40,
-      "pj": 30
+      "pts": 42,
+      "pj": 31
     },
     {
       "abrev": "COL",
       "nom": "Colorado Avalanche",
       "nomFr": "Avalanche du Colorado",
       "ville": "Colorado",
-      "pts": 39,
-      "pj": 28
+      "pts": 41,
+      "pj": 29
     },
     {
       "abrev": "OTT",
       "nom": "Ottawa Senators",
       "nomFr": "Sénateurs d'Ottawa",
       "ville": "Ottawa",
-      "pts": 39,
-      "pj": 30
+      "pts": 41,
+      "pj": 31
+    },
+    {
+      "abrev": "DAL",
+      "nom": "Dallas Stars",
+      "nomFr": "Stars de Dallas",
+      "ville": "Dallas",
+      "pts": 38,
+      "pj": 29
     },
     {
       "abrev": "FLA",
@@ -63,7 +71,7 @@
       "nomFr": "Panthers de la Floride",
       "ville": "Florida",
       "pts": 37,
-      "pj": 29
+      "pj": 30
     },
     {
       "abrev": "TBL",
@@ -71,7 +79,7 @@
       "nomFr": "Lightning de Tampa Bay",
       "ville": "Tampa Bay",
       "pts": 36,
-      "pj": 27
+      "pj": 28
     },
     {
       "abrev": "NSH",
@@ -79,15 +87,23 @@
       "nomFr": "Predators de Nashville",
       "ville": "Nashville",
       "pts": 36,
+      "pj": 29
+    },
+    {
+      "abrev": "BOS",
+      "nom": "Boston Bruins",
+      "nomFr": "Bruins de Boston",
+      "ville": "Boston",
+      "pts": 35,
       "pj": 28
     },
     {
-      "abrev": "DAL",
-      "nom": "Dallas Stars",
-      "nomFr": "Stars de Dallas",
-      "ville": "Dallas",
-      "pts": 36,
-      "pj": 28
+      "abrev": "MTL",
+      "nom": "Montréal Canadiens",
+      "nomFr": "Canadiens de Montréal",
+      "ville": "Montréal",
+      "pts": 35,
+      "pj": 30
     },
     {
       "abrev": "UTA",
@@ -95,15 +111,7 @@
       "nomFr": "Mammoth de l'Utah",
       "ville": "Utah",
       "pts": 35,
-      "pj": 31
-    },
-    {
-      "abrev": "BOS",
-      "nom": "Boston Bruins",
-      "nomFr": "Bruins de Boston",
-      "ville": "Boston",
-      "pts": 33,
-      "pj": 27
+      "pj": 32
     },
     {
       "abrev": "STL",
@@ -122,28 +130,20 @@
       "pj": 29
     },
     {
-      "abrev": "MTL",
-      "nom": "Montréal Canadiens",
-      "nomFr": "Canadiens de Montréal",
-      "ville": "Montréal",
-      "pts": 33,
-      "pj": 29
-    },
-    {
       "abrev": "WPG",
       "nom": "Winnipeg Jets",
       "nomFr": "Jets de Winnipeg",
       "ville": "Winnipeg",
       "pts": 33,
-      "pj": 30
+      "pj": 31
     },
     {
       "abrev": "NYR",
       "nom": "New York Rangers",
       "nomFr": "Rangers de New York",
       "ville": "NY Rangers",
-      "pts": 31,
-      "pj": 28
+      "pts": 32,
+      "pj": 29
     },
     {
       "abrev": "BUF",
@@ -152,6 +152,14 @@
       "ville": "Buffalo",
       "pts": 31,
       "pj": 29
+    },
+    {
+      "abrev": "WSH",
+      "nom": "Washington Capitals",
+      "nomFr": "Capitals de Washington",
+      "ville": "Washington",
+      "pts": 28,
+      "pj": 27
     },
     {
       "abrev": "SEA",
@@ -178,28 +186,20 @@
       "pj": 32
     },
     {
-      "abrev": "WSH",
-      "nom": "Washington Capitals",
-      "nomFr": "Capitals de Washington",
-      "ville": "Washington",
-      "pts": 26,
-      "pj": 26
-    },
-    {
-      "abrev": "CGY",
-      "nom": "Calgary Flames",
-      "nomFr": "Flames de Calgary",
-      "ville": "Calgary",
-      "pts": 26,
-      "pj": 30
-    },
-    {
       "abrev": "TOR",
       "nom": "Toronto Maple Leafs",
       "nomFr": "Maple Leafs de Toronto",
       "ville": "Toronto",
+      "pts": 27,
+      "pj": 31
+    },
+    {
+      "abrev": "LAK",
+      "nom": "Los Angeles Kings",
+      "nomFr": "Kings de Los Angeles",
+      "ville": "Los Angeles",
       "pts": 26,
-      "pj": 30
+      "pj": 27
     },
     {
       "abrev": "CHI",
@@ -210,28 +210,28 @@
       "pj": 30
     },
     {
+      "abrev": "CGY",
+      "nom": "Calgary Flames",
+      "nomFr": "Flames de Calgary",
+      "ville": "Calgary",
+      "pts": 26,
+      "pj": 31
+    },
+    {
       "abrev": "PHI",
       "nom": "Philadelphia Flyers",
       "nomFr": "Flyers de Philadelphie",
       "ville": "Philadelphia",
       "pts": 26,
-      "pj": 31
-    },
-    {
-      "abrev": "LAK",
-      "nom": "Los Angeles Kings",
-      "nomFr": "Kings de Los Angeles",
-      "ville": "Los Angeles",
-      "pts": 24,
-      "pj": 26
+      "pj": 32
     },
     {
       "abrev": "CBJ",
       "nom": "Columbus Blue Jackets",
       "nomFr": "Blue Jackets de Columbus",
       "ville": "Columbus",
-      "pts": 23,
-      "pj": 26
+      "pts": 25,
+      "pj": 27
     },
     {
       "abrev": "DET",
@@ -239,7 +239,7 @@
       "nomFr": "Red Wings de Detroit",
       "ville": "Detroit",
       "pts": 23,
-      "pj": 28
+      "pj": 29
     },
     {
       "abrev": "PIT",
@@ -247,7 +247,7 @@
       "nomFr": "Penguins de Pittsburgh",
       "ville": "Pittsburgh",
       "pts": 22,
-      "pj": 28
+      "pj": 29
     },
     {
       "abrev": "VAN",
@@ -255,7 +255,7 @@
       "nomFr": "Canucks de Vancouver",
       "ville": "Vancouver",
       "pts": 14,
-      "pj": 31
+      "pj": 32
     }
   ]
 }
