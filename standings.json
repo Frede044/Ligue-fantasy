@@ -1,5 +1,5 @@
 {
-  "majLe": "2026-12-06T18:25:22Z",
+  "majLe": "2026-12-07T23:28:25Z",
   "equipes": [
     {
       "abrev": "MIN",
@@ -18,6 +18,14 @@
       "pj": 29
     },
     {
+      "abrev": "EDM",
+      "nom": "Edmonton Oilers",
+      "nomFr": "Oilers d'Edmonton",
+      "ville": "Edmonton",
+      "pts": 46,
+      "pj": 32
+    },
+    {
       "abrev": "NJD",
       "nom": "New Jersey Devils",
       "nomFr": "Devils du New Jersey",
@@ -26,12 +34,20 @@
       "pj": 30
     },
     {
-      "abrev": "EDM",
-      "nom": "Edmonton Oilers",
-      "nomFr": "Oilers d'Edmonton",
-      "ville": "Edmonton",
-      "pts": 44,
-      "pj": 31
+      "abrev": "COL",
+      "nom": "Colorado Avalanche",
+      "nomFr": "Avalanche du Colorado",
+      "ville": "Colorado",
+      "pts": 43,
+      "pj": 30
+    },
+    {
+      "abrev": "OTT",
+      "nom": "Ottawa Senators",
+      "nomFr": "Sénateurs d'Ottawa",
+      "ville": "Ottawa",
+      "pts": 43,
+      "pj": 32
     },
     {
       "abrev": "VGK",
@@ -39,22 +55,6 @@
       "nomFr": "Golden Knights de Vegas",
       "ville": "Vegas",
       "pts": 42,
-      "pj": 31
-    },
-    {
-      "abrev": "COL",
-      "nom": "Colorado Avalanche",
-      "nomFr": "Avalanche du Colorado",
-      "ville": "Colorado",
-      "pts": 41,
-      "pj": 29
-    },
-    {
-      "abrev": "OTT",
-      "nom": "Ottawa Senators",
-      "nomFr": "Sénateurs d'Ottawa",
-      "ville": "Ottawa",
-      "pts": 41,
       "pj": 31
     },
     {
@@ -74,20 +74,20 @@
       "pj": 30
     },
     {
+      "abrev": "NSH",
+      "nom": "Nashville Predators",
+      "nomFr": "Predators de Nashville",
+      "ville": "Nashville",
+      "pts": 37,
+      "pj": 30
+    },
+    {
       "abrev": "TBL",
       "nom": "Tampa Bay Lightning",
       "nomFr": "Lightning de Tampa Bay",
       "ville": "Tampa Bay",
       "pts": 36,
       "pj": 28
-    },
-    {
-      "abrev": "NSH",
-      "nom": "Nashville Predators",
-      "nomFr": "Predators de Nashville",
-      "ville": "Nashville",
-      "pts": 36,
-      "pj": 29
     },
     {
       "abrev": "BOS",
@@ -98,12 +98,20 @@
       "pj": 28
     },
     {
+      "abrev": "STL",
+      "nom": "St. Louis Blues",
+      "nomFr": "Blues de St. Louis",
+      "ville": "St. Louis",
+      "pts": 35,
+      "pj": 30
+    },
+    {
       "abrev": "MTL",
       "nom": "Montréal Canadiens",
       "nomFr": "Canadiens de Montréal",
       "ville": "Montréal",
       "pts": 35,
-      "pj": 30
+      "pj": 31
     },
     {
       "abrev": "UTA",
@@ -114,20 +122,12 @@
       "pj": 32
     },
     {
-      "abrev": "STL",
-      "nom": "St. Louis Blues",
-      "nomFr": "Blues de St. Louis",
-      "ville": "St. Louis",
-      "pts": 33,
-      "pj": 29
-    },
-    {
       "abrev": "NYI",
       "nom": "New York Islanders",
       "nomFr": "Islanders de New York",
       "ville": "NY Islanders",
-      "pts": 33,
-      "pj": 29
+      "pts": 34,
+      "pj": 30
     },
     {
       "abrev": "WPG",
@@ -135,7 +135,7 @@
       "nomFr": "Jets de Winnipeg",
       "ville": "Winnipeg",
       "pts": 33,
-      "pj": 31
+      "pj": 32
     },
     {
       "abrev": "NYR",
@@ -151,7 +151,31 @@
       "nomFr": "Sabres de Buffalo",
       "ville": "Buffalo",
       "pts": 31,
-      "pj": 29
+      "pj": 30
+    },
+    {
+      "abrev": "SEA",
+      "nom": "Seattle Kraken",
+      "nomFr": "Kraken de Seattle",
+      "ville": "Seattle",
+      "pts": 30,
+      "pj": 28
+    },
+    {
+      "abrev": "ANA",
+      "nom": "Anaheim Ducks",
+      "nomFr": "Ducks d'Anaheim",
+      "ville": "Anaheim",
+      "pts": 30,
+      "pj": 31
+    },
+    {
+      "abrev": "SJS",
+      "nom": "San Jose Sharks",
+      "nomFr": "Sharks de San Jose",
+      "ville": "San Jose",
+      "pts": 29,
+      "pj": 33
     },
     {
       "abrev": "WSH",
@@ -160,30 +184,6 @@
       "ville": "Washington",
       "pts": 28,
       "pj": 27
-    },
-    {
-      "abrev": "SEA",
-      "nom": "Seattle Kraken",
-      "nomFr": "Kraken de Seattle",
-      "ville": "Seattle",
-      "pts": 28,
-      "pj": 27
-    },
-    {
-      "abrev": "ANA",
-      "nom": "Anaheim Ducks",
-      "nomFr": "Ducks d'Anaheim",
-      "ville": "Anaheim",
-      "pts": 28,
-      "pj": 30
-    },
-    {
-      "abrev": "SJS",
-      "nom": "San Jose Sharks",
-      "nomFr": "Sharks de San Jose",
-      "ville": "San Jose",
-      "pts": 28,
-      "pj": 32
     },
     {
       "abrev": "TOR",
@@ -202,18 +202,18 @@
       "pj": 27
     },
     {
-      "abrev": "CHI",
-      "nom": "Chicago Blackhawks",
-      "nomFr": "Blackhawks de Chicago",
-      "ville": "Chicago",
-      "pts": 26,
-      "pj": 30
-    },
-    {
       "abrev": "CGY",
       "nom": "Calgary Flames",
       "nomFr": "Flames de Calgary",
       "ville": "Calgary",
+      "pts": 26,
+      "pj": 31
+    },
+    {
+      "abrev": "CHI",
+      "nom": "Chicago Blackhawks",
+      "nomFr": "Blackhawks de Chicago",
+      "ville": "Chicago",
       "pts": 26,
       "pj": 31
     },
@@ -234,19 +234,19 @@
       "pj": 27
     },
     {
+      "abrev": "PIT",
+      "nom": "Pittsburgh Penguins",
+      "nomFr": "Penguins de Pittsburgh",
+      "ville": "Pittsburgh",
+      "pts": 24,
+      "pj": 30
+    },
+    {
       "abrev": "DET",
       "nom": "Detroit Red Wings",
       "nomFr": "Red Wings de Detroit",
       "ville": "Detroit",
       "pts": 23,
-      "pj": 29
-    },
-    {
-      "abrev": "PIT",
-      "nom": "Pittsburgh Penguins",
-      "nomFr": "Penguins de Pittsburgh",
-      "ville": "Pittsburgh",
-      "pts": 22,
       "pj": 29
     },
     {
