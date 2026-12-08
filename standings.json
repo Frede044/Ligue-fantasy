@@ -1,5 +1,5 @@
 {
-  "majLe": "2026-12-07T23:28:25Z",
+  "majLe": "2026-12-08T21:39:31Z",
   "equipes": [
     {
       "abrev": "MIN",
@@ -18,20 +18,20 @@
       "pj": 29
     },
     {
+      "abrev": "NJD",
+      "nom": "New Jersey Devils",
+      "nomFr": "Devils du New Jersey",
+      "ville": "New Jersey",
+      "pts": 46,
+      "pj": 31
+    },
+    {
       "abrev": "EDM",
       "nom": "Edmonton Oilers",
       "nomFr": "Oilers d'Edmonton",
       "ville": "Edmonton",
       "pts": 46,
       "pj": 32
-    },
-    {
-      "abrev": "NJD",
-      "nom": "New Jersey Devils",
-      "nomFr": "Devils du New Jersey",
-      "ville": "New Jersey",
-      "pts": 44,
-      "pj": 30
     },
     {
       "abrev": "COL",
@@ -66,6 +66,14 @@
       "pj": 29
     },
     {
+      "abrev": "TBL",
+      "nom": "Tampa Bay Lightning",
+      "nomFr": "Lightning de Tampa Bay",
+      "ville": "Tampa Bay",
+      "pts": 37,
+      "pj": 29
+    },
+    {
       "abrev": "FLA",
       "nom": "Florida Panthers",
       "nomFr": "Panthers de la Floride",
@@ -80,14 +88,6 @@
       "ville": "Nashville",
       "pts": 37,
       "pj": 30
-    },
-    {
-      "abrev": "TBL",
-      "nom": "Tampa Bay Lightning",
-      "nomFr": "Lightning de Tampa Bay",
-      "ville": "Tampa Bay",
-      "pts": 36,
-      "pj": 28
     },
     {
       "abrev": "BOS",
@@ -143,7 +143,7 @@
       "nomFr": "Rangers de New York",
       "ville": "NY Rangers",
       "pts": 32,
-      "pj": 29
+      "pj": 30
     },
     {
       "abrev": "BUF",
@@ -152,6 +152,14 @@
       "ville": "Buffalo",
       "pts": 31,
       "pj": 30
+    },
+    {
+      "abrev": "WSH",
+      "nom": "Washington Capitals",
+      "nomFr": "Capitals de Washington",
+      "ville": "Washington",
+      "pts": 30,
+      "pj": 28
     },
     {
       "abrev": "SEA",
@@ -178,12 +186,12 @@
       "pj": 33
     },
     {
-      "abrev": "WSH",
-      "nom": "Washington Capitals",
-      "nomFr": "Capitals de Washington",
-      "ville": "Washington",
-      "pts": 28,
-      "pj": 27
+      "abrev": "CBJ",
+      "nom": "Columbus Blue Jackets",
+      "nomFr": "Blue Jackets de Columbus",
+      "ville": "Columbus",
+      "pts": 27,
+      "pj": 28
     },
     {
       "abrev": "TOR",
@@ -226,14 +234,6 @@
       "pj": 32
     },
     {
-      "abrev": "CBJ",
-      "nom": "Columbus Blue Jackets",
-      "nomFr": "Blue Jackets de Columbus",
-      "ville": "Columbus",
-      "pts": 25,
-      "pj": 27
-    },
-    {
       "abrev": "PIT",
       "nom": "Pittsburgh Penguins",
       "nomFr": "Penguins de Pittsburgh",
@@ -255,7 +255,7 @@
       "nomFr": "Canucks de Vancouver",
       "ville": "Vancouver",
       "pts": 14,
-      "pj": 32
+      "pj": 33
     }
   ]
 }
