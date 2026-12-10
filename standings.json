@@ -1,21 +1,29 @@
 {
-  "majLe": "2026-12-08T21:39:31Z",
+  "majLe": "2026-12-10T00:28:56Z",
   "equipes": [
+    {
+      "abrev": "CAR",
+      "nom": "Carolina Hurricanes",
+      "nomFr": "Hurricanes de la Caroline",
+      "ville": "Carolina",
+      "pts": 49,
+      "pj": 30
+    },
     {
       "abrev": "MIN",
       "nom": "Minnesota Wild",
       "nomFr": "Wild du Minnesota",
       "ville": "Minnesota",
       "pts": 48,
-      "pj": 32
+      "pj": 33
     },
     {
-      "abrev": "CAR",
-      "nom": "Carolina Hurricanes",
-      "nomFr": "Hurricanes de la Caroline",
-      "ville": "Carolina",
-      "pts": 47,
-      "pj": 29
+      "abrev": "EDM",
+      "nom": "Edmonton Oilers",
+      "nomFr": "Oilers d'Edmonton",
+      "ville": "Edmonton",
+      "pts": 48,
+      "pj": 33
     },
     {
       "abrev": "NJD",
@@ -26,11 +34,19 @@
       "pj": 31
     },
     {
-      "abrev": "EDM",
-      "nom": "Edmonton Oilers",
-      "nomFr": "Oilers d'Edmonton",
-      "ville": "Edmonton",
-      "pts": 46,
+      "abrev": "OTT",
+      "nom": "Ottawa Senators",
+      "nomFr": "Sénateurs d'Ottawa",
+      "ville": "Ottawa",
+      "pts": 45,
+      "pj": 33
+    },
+    {
+      "abrev": "VGK",
+      "nom": "Vegas Golden Knights",
+      "nomFr": "Golden Knights de Vegas",
+      "ville": "Vegas",
+      "pts": 44,
       "pj": 32
     },
     {
@@ -39,22 +55,14 @@
       "nomFr": "Avalanche du Colorado",
       "ville": "Colorado",
       "pts": 43,
-      "pj": 30
+      "pj": 31
     },
     {
-      "abrev": "OTT",
-      "nom": "Ottawa Senators",
-      "nomFr": "Sénateurs d'Ottawa",
-      "ville": "Ottawa",
-      "pts": 43,
-      "pj": 32
-    },
-    {
-      "abrev": "VGK",
-      "nom": "Vegas Golden Knights",
-      "nomFr": "Golden Knights de Vegas",
-      "ville": "Vegas",
-      "pts": 42,
+      "abrev": "FLA",
+      "nom": "Florida Panthers",
+      "nomFr": "Panthers de la Floride",
+      "ville": "Florida",
+      "pts": 39,
       "pj": 31
     },
     {
@@ -74,12 +82,12 @@
       "pj": 29
     },
     {
-      "abrev": "FLA",
-      "nom": "Florida Panthers",
-      "nomFr": "Panthers de la Floride",
-      "ville": "Florida",
+      "abrev": "STL",
+      "nom": "St. Louis Blues",
+      "nomFr": "Blues de St. Louis",
+      "ville": "St. Louis",
       "pts": 37,
-      "pj": 30
+      "pj": 31
     },
     {
       "abrev": "NSH",
@@ -87,7 +95,7 @@
       "nomFr": "Predators de Nashville",
       "ville": "Nashville",
       "pts": 37,
-      "pj": 30
+      "pj": 31
     },
     {
       "abrev": "BOS",
@@ -95,23 +103,7 @@
       "nomFr": "Bruins de Boston",
       "ville": "Boston",
       "pts": 35,
-      "pj": 28
-    },
-    {
-      "abrev": "STL",
-      "nom": "St. Louis Blues",
-      "nomFr": "Blues de St. Louis",
-      "ville": "St. Louis",
-      "pts": 35,
-      "pj": 30
-    },
-    {
-      "abrev": "MTL",
-      "nom": "Montréal Canadiens",
-      "nomFr": "Canadiens de Montréal",
-      "ville": "Montréal",
-      "pts": 35,
-      "pj": 31
+      "pj": 29
     },
     {
       "abrev": "UTA",
@@ -122,6 +114,22 @@
       "pj": 32
     },
     {
+      "abrev": "MTL",
+      "nom": "Montréal Canadiens",
+      "nomFr": "Canadiens de Montréal",
+      "ville": "Montréal",
+      "pts": 35,
+      "pj": 32
+    },
+    {
+      "abrev": "WPG",
+      "nom": "Winnipeg Jets",
+      "nomFr": "Jets de Winnipeg",
+      "ville": "Winnipeg",
+      "pts": 35,
+      "pj": 33
+    },
+    {
       "abrev": "NYI",
       "nom": "New York Islanders",
       "nomFr": "Islanders de New York",
@@ -130,20 +138,20 @@
       "pj": 30
     },
     {
-      "abrev": "WPG",
-      "nom": "Winnipeg Jets",
-      "nomFr": "Jets de Winnipeg",
-      "ville": "Winnipeg",
-      "pts": 33,
-      "pj": 32
-    },
-    {
       "abrev": "NYR",
       "nom": "New York Rangers",
       "nomFr": "Rangers de New York",
       "ville": "NY Rangers",
       "pts": 32,
-      "pj": 30
+      "pj": 31
+    },
+    {
+      "abrev": "SEA",
+      "nom": "Seattle Kraken",
+      "nomFr": "Kraken de Seattle",
+      "ville": "Seattle",
+      "pts": 31,
+      "pj": 29
     },
     {
       "abrev": "BUF",
@@ -154,18 +162,18 @@
       "pj": 30
     },
     {
+      "abrev": "SJS",
+      "nom": "San Jose Sharks",
+      "nomFr": "Sharks de San Jose",
+      "ville": "San Jose",
+      "pts": 31,
+      "pj": 34
+    },
+    {
       "abrev": "WSH",
       "nom": "Washington Capitals",
       "nomFr": "Capitals de Washington",
       "ville": "Washington",
-      "pts": 30,
-      "pj": 28
-    },
-    {
-      "abrev": "SEA",
-      "nom": "Seattle Kraken",
-      "nomFr": "Kraken de Seattle",
-      "ville": "Seattle",
       "pts": 30,
       "pj": 28
     },
@@ -175,15 +183,15 @@
       "nomFr": "Ducks d'Anaheim",
       "ville": "Anaheim",
       "pts": 30,
-      "pj": 31
+      "pj": 32
     },
     {
-      "abrev": "SJS",
-      "nom": "San Jose Sharks",
-      "nomFr": "Sharks de San Jose",
-      "ville": "San Jose",
-      "pts": 29,
-      "pj": 33
+      "abrev": "CGY",
+      "nom": "Calgary Flames",
+      "nomFr": "Flames de Calgary",
+      "ville": "Calgary",
+      "pts": 28,
+      "pj": 32
     },
     {
       "abrev": "CBJ",
@@ -210,10 +218,10 @@
       "pj": 27
     },
     {
-      "abrev": "CGY",
-      "nom": "Calgary Flames",
-      "nomFr": "Flames de Calgary",
-      "ville": "Calgary",
+      "abrev": "PIT",
+      "nom": "Pittsburgh Penguins",
+      "nomFr": "Penguins de Pittsburgh",
+      "ville": "Pittsburgh",
       "pts": 26,
       "pj": 31
     },
@@ -223,7 +231,7 @@
       "nomFr": "Blackhawks de Chicago",
       "ville": "Chicago",
       "pts": 26,
-      "pj": 31
+      "pj": 32
     },
     {
       "abrev": "PHI",
@@ -231,15 +239,7 @@
       "nomFr": "Flyers de Philadelphie",
       "ville": "Philadelphia",
       "pts": 26,
-      "pj": 32
-    },
-    {
-      "abrev": "PIT",
-      "nom": "Pittsburgh Penguins",
-      "nomFr": "Penguins de Pittsburgh",
-      "ville": "Pittsburgh",
-      "pts": 24,
-      "pj": 30
+      "pj": 33
     },
     {
       "abrev": "DET",
