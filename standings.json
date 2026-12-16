@@ -1,5 +1,5 @@
 {
-  "majLe": "2026-12-16T04:37:02Z",
+  "majLe": "2026-12-16T19:44:00Z",
   "equipes": [
     {
       "abrev": "CAR",
@@ -71,7 +71,15 @@
       "nomFr": "Stars de Dallas",
       "ville": "Dallas",
       "pts": 42,
-      "pj": 31
+      "pj": 32
+    },
+    {
+      "abrev": "UTA",
+      "nom": "Utah Mammoth",
+      "nomFr": "Mammoth de l'Utah",
+      "ville": "Utah",
+      "pts": 42,
+      "pj": 36
     },
     {
       "abrev": "NSH",
@@ -80,14 +88,6 @@
       "ville": "Nashville",
       "pts": 41,
       "pj": 34
-    },
-    {
-      "abrev": "UTA",
-      "nom": "Utah Mammoth",
-      "nomFr": "Mammoth de l'Utah",
-      "ville": "Utah",
-      "pts": 41,
-      "pj": 35
     },
     {
       "abrev": "TBL",
@@ -138,6 +138,14 @@
       "pj": 35
     },
     {
+      "abrev": "NYI",
+      "nom": "New York Islanders",
+      "nomFr": "Islanders de New York",
+      "ville": "NY Islanders",
+      "pts": 37,
+      "pj": 33
+    },
+    {
       "abrev": "BUF",
       "nom": "Buffalo Sabres",
       "nomFr": "Sabres de Buffalo",
@@ -146,12 +154,12 @@
       "pj": 34
     },
     {
-      "abrev": "NYI",
-      "nom": "New York Islanders",
-      "nomFr": "Islanders de New York",
-      "ville": "NY Islanders",
-      "pts": 35,
-      "pj": 32
+      "abrev": "WSH",
+      "nom": "Washington Capitals",
+      "nomFr": "Capitals de Washington",
+      "ville": "Washington",
+      "pts": 36,
+      "pj": 31
     },
     {
       "abrev": "ANA",
@@ -168,14 +176,6 @@
       "ville": "San Jose",
       "pts": 35,
       "pj": 37
-    },
-    {
-      "abrev": "WSH",
-      "nom": "Washington Capitals",
-      "nomFr": "Capitals de Washington",
-      "ville": "Washington",
-      "pts": 34,
-      "pj": 30
     },
     {
       "abrev": "SEA",
